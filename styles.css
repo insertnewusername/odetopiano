@@ -53,13 +53,13 @@ div {
   flex-wrap:wrap;
   text-align:center;
   background-color:bisque;
-  flex-direction:column;
+  flex-direction:row;
   justify-content:space-evenly;
   place-items:center;
 }
 
 .songTitle div {
-  width:33.33333%;
+  width:32.33333%;
 }
 
 .songTitle img {
@@ -279,6 +279,10 @@ li.dropdown {
 
   .bgInfo {
     width:100%;
+  }
+
+  .songTitle {
+    flex-direction:column;
   }
   
 }
