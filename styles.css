@@ -74,6 +74,8 @@ div {
   justify-content:space-evenly;
   padding:16px;
   gap:10%;
+  background-color:#a7790f48;
+  border-radius:16px;
 
 }
 
