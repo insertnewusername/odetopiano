@@ -38,14 +38,7 @@ div {
   text-align:center;
 }
 
-.songInfo {
-  display:flex;
-  flex-wrap:wrap;
-  flex-direction:column;
-  justify-content:space-evenly;
-  padding-left: 30%;
-  order:2;
-}
+
 
 
 .songTitle {
@@ -77,16 +70,14 @@ div {
 }
 
 .songOverview { 
-  order:2;
-  width:50%;
-}
-
-.overviewWrapper {
   display:flex;
   justify-content:space-evenly;
-  flex-wrap:wrap;
-  flex-direction:row;
+  padding:16px;
+  gap:10%;
+
 }
+
+
 
 .timeLiving h1, .timeLiving h2{
   margin-bottom:15%;
@@ -94,8 +85,7 @@ div {
 
 .bgInfo {
   text-align:center;
-  order:1;
-  width:50%;
+  width:40%;
 }
 
 
@@ -273,9 +263,7 @@ li.dropdown {
     padding-left:30px;
   }
 
-  .songOverview {
-    width:100%;
-  }
+
 
   .bgInfo {
     width:100%;
